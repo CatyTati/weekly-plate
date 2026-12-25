@@ -69,6 +69,18 @@ below, Android builds use the phone's account picker instead, which shows
 
 Without the variable, Google sign-in keeps using the browser.
 
+**iPhone** also needs:
+
+- Google Cloud > Clients: the **iOS** client (bundle ID `com.catytati.weeklyplate`).
+  Its URL scheme is already in `app.json` (the google-signin plugin).
+- expo.dev > Environment variables: `EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID` = the iOS
+  client's ID (and in `.env`).
+- Supabase > Providers > Google: add the iOS client ID to **Client IDs** after the Web
+  one (comma between them), and turn on **Skip nonce checks** (Google's iOS sign-in
+  puts a nonce in the token that the app can't read).
+
+Without `EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID`, the iPhone uses the browser for Google.
+
 ## Code
 
 | Path | What it is |

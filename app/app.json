@@ -33,7 +33,13 @@
           "microphonePermission": false
         }
       ],
-      "expo-apple-authentication"
+      "expo-apple-authentication",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.868436569991-ktlaf0atr3scf3q62fi2k35pb4pj2ugp"
+        }
+      ]
     ],
     "scheme": "weeklyplate",
     "extra": {
